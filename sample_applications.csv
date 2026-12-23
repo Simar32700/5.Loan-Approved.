@@ -1,0 +1,6 @@
+no_of_dependents,income_annum,loan_amount,loan_term,cibil_score,residential_assets_value,commercial_assets_value,luxury_assets_value,bank_asset_value,education,self_employed
+3.0,8300000.0,31400000.0,6.0,674.0,1000000.0,1600000.0,17200000.0,6100000.0,Not Graduate,Yes
+4.0,3100000.0,8200000.0,18.0,408.0,2900000.0,3800000.0,10800000.0,3100000.0,Not Graduate,Yes
+1.0,8000000.0,31900000.0,12.0,504.0,23800000.0,1500000.0,22100000.0,6000000.0,Graduate,No
+0.0,3800000.0,13300000.0,6.0,655.0,9600000.0,0.0,8600000.0,2600000.0,Not Graduate,No
+3.0,1500000.0,5500000.0,16.0,717.0,2100000.0,800000.0,4400000.0,1300000.0,Not Graduate,No

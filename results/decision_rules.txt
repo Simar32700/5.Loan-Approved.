@@ -1,0 +1,112 @@
+|--- numeric__cibil_score <= 549.50
+|   |--- numeric__loan_term <= 5.00
+|   |   |--- numeric__loan_amount <= 26250000.00
+|   |   |   |--- numeric__income_annum <= 7050000.00
+|   |   |   |   |--- numeric__loan_amount <= 16050000.00
+|   |   |   |   |   |--- numeric__income_annum <= 3850000.00
+|   |   |   |   |   |   |--- numeric__loan_amount <= 10300000.00
+|   |   |   |   |   |   |   |--- numeric__income_annum <= 2800000.00
+|   |   |   |   |   |   |   |   |--- numeric__loan_amount <= 7150000.00
+|   |   |   |   |   |   |   |   |   |--- numeric__luxury_assets_value <= 5700000.00
+|   |   |   |   |   |   |   |   |   |   |--- numeric__no_of_dependents <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- numeric__no_of_dependents >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |   |--- numeric__luxury_assets_value >  5700000.00
+|   |   |   |   |   |   |   |   |   |   |--- numeric__residential_assets_value <= 1500000.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- numeric__residential_assets_value >  1500000.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- numeric__loan_amount >  7150000.00
+|   |   |   |   |   |   |   |   |   |--- numeric__commercial_assets_value <= 1600000.00
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- numeric__commercial_assets_value >  1600000.00
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- numeric__income_annum >  2800000.00
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- numeric__loan_amount >  10300000.00
+|   |   |   |   |   |   |   |--- numeric__bank_asset_value <= 2550000.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- numeric__bank_asset_value >  2550000.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- numeric__income_annum >  3850000.00
+|   |   |   |   |   |   |--- numeric__loan_amount <= 14550000.00
+|   |   |   |   |   |   |   |--- numeric__commercial_assets_value <= 3500000.00
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- numeric__commercial_assets_value >  3500000.00
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- numeric__loan_amount >  14550000.00
+|   |   |   |   |   |   |   |--- numeric__income_annum <= 5050000.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- numeric__income_annum >  5050000.00
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- numeric__loan_amount >  16050000.00
+|   |   |   |   |   |--- numeric__income_annum <= 6150000.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- numeric__income_annum >  6150000.00
+|   |   |   |   |   |   |--- numeric__loan_amount <= 20350000.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- numeric__loan_amount >  20350000.00
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- numeric__income_annum >  7050000.00
+|   |   |   |   |--- numeric__cibil_score <= 343.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- numeric__cibil_score >  343.50
+|   |   |   |   |   |--- numeric__income_annum <= 7450000.00
+|   |   |   |   |   |   |--- numeric__loan_amount <= 17900000.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- numeric__loan_amount >  17900000.00
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- numeric__income_annum >  7450000.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- numeric__loan_amount >  26250000.00
+|   |   |   |--- numeric__commercial_assets_value <= 16750000.00
+|   |   |   |   |--- class: 1
+|   |   |   |--- numeric__commercial_assets_value >  16750000.00
+|   |   |   |   |--- class: 1
+|   |--- numeric__loan_term >  5.00
+|   |   |--- class: 0
+|--- numeric__cibil_score >  549.50
+|   |--- numeric__residential_assets_value <= 950000.00
+|   |   |--- numeric__commercial_assets_value <= 450000.00
+|   |   |   |--- numeric__loan_amount <= 3000000.00
+|   |   |   |   |--- numeric__residential_assets_value <= 150000.00
+|   |   |   |   |   |--- numeric__bank_asset_value <= 500000.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- numeric__bank_asset_value >  500000.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- numeric__residential_assets_value >  150000.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- numeric__loan_amount >  3000000.00
+|   |   |   |   |--- numeric__cibil_score <= 758.50
+|   |   |   |   |   |--- numeric__no_of_dependents <= 2.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- numeric__no_of_dependents >  2.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- numeric__cibil_score >  758.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- numeric__commercial_assets_value >  450000.00
+|   |   |   |--- numeric__loan_amount <= 30600000.00
+|   |   |   |   |--- numeric__loan_term <= 19.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- numeric__loan_term >  19.00
+|   |   |   |   |   |--- numeric__loan_amount <= 7600000.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- numeric__loan_amount >  7600000.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- numeric__loan_amount >  30600000.00
+|   |   |   |   |--- class: 1
+|   |--- numeric__residential_assets_value >  950000.00
+|   |   |--- numeric__loan_amount <= 1000000.00
+|   |   |   |--- class: 1
+|   |   |--- numeric__loan_amount >  1000000.00
+|   |   |   |--- numeric__commercial_assets_value <= 1150000.00
+|   |   |   |   |--- numeric__commercial_assets_value <= 1050000.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- numeric__commercial_assets_value >  1050000.00
+|   |   |   |   |   |--- numeric__cibil_score <= 694.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- numeric__cibil_score >  694.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- numeric__commercial_assets_value >  1150000.00
+|   |   |   |   |--- class: 1

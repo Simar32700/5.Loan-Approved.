@@ -1,0 +1,37 @@
+{
+  "raw_rows": 4269,
+  "cleaned_rows": 4269,
+  "missing_target_rows_removed": 0,
+  "duplicate_rows_removed": 0,
+  "invalid_numeric_values_set_missing": {
+    "no_of_dependents": 0,
+    "income_annum": 0,
+    "loan_amount": 0,
+    "loan_term": 0,
+    "cibil_score": 0,
+    "residential_assets_value": 28,
+    "commercial_assets_value": 0,
+    "luxury_assets_value": 0,
+    "bank_asset_value": 0
+  },
+  "missing_after_cleaning": {
+    "loan_id": 0,
+    "no_of_dependents": 0,
+    "education": 0,
+    "self_employed": 0,
+    "income_annum": 0,
+    "loan_amount": 0,
+    "loan_term": 0,
+    "cibil_score": 0,
+    "residential_assets_value": 28,
+    "commercial_assets_value": 0,
+    "luxury_assets_value": 0,
+    "bank_asset_value": 0,
+    "loan_status": 0
+  },
+  "class_counts": {
+    "Approved": 2656,
+    "Rejected": 1613
+  },
+  "raw_csv_sha256": "4b5cd093d178378f4cfa8c107adb6e599b88be9d8a3b51f3b99c0d5914154e54"
+}

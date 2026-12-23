@@ -1,0 +1,14 @@
+,importance
+numeric__cibil_score,0.8327610939021767
+numeric__loan_term,0.08586467732905824
+numeric__loan_amount,0.03782556054059128
+numeric__income_annum,0.029665514691048576
+numeric__luxury_assets_value,0.006851621881722134
+numeric__bank_asset_value,0.0030793479602243177
+numeric__no_of_dependents,0.0023885245599507836
+numeric__commercial_assets_value,0.0010501750237883484
+numeric__residential_assets_value,0.0005134841114395187
+categorical__education_Graduate,0.0
+categorical__education_Not Graduate,0.0
+categorical__self_employed_No,0.0
+categorical__self_employed_Yes,0.0
